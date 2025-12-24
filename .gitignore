@@ -1,0 +1,10 @@
+# R session files
+.RData
+.Rhistory
+
+# RStudio user-specific files
+.Rproj.user/
+
+# OS files
+Thumbs.db
+.DS_Store
